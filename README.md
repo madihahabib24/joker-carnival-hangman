@@ -1,17 +1,22 @@
-# hangman_game
 
-A new Flutter project.
+# Joker Carnival Hangman 🎭
 
-## Getting Started
+A fun and colorful Hangman game built with Flutter.
 
-This project is a starting point for a Flutter application.
+## Features
+- Interactive Hangman gameplay
+- Colorful Joker Carnival theme
+- Dark and Light mode
+- Alphabet selection buttons
+- Score tracking
+- Win and Game Over screens
 
-A few resources to get you started if this is your first Flutter project:
+## Technologies Used
+- Flutter
+- Dart
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## How to Run
+1. Clone this repository.
+2. Run `flutter pub get`.
+3. Run `flutter run`.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
